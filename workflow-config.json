@@ -1,0 +1,79 @@
+{
+  "workflow_name": "Sustainable Luxury Metallic ASMR Short Generator",
+  "version": "1.0.0",
+  "description": "Generates and uploads AI-powered metallic ASMR videos using renewable free-tier APIs",
+  
+  "sustainability_requirements": {
+    "max_hourly_cost": "$0.05",
+    "renewable_credits_only": true,
+    "daily_execution_limit": 24,
+    "monthly_budget_target": "$1.00"
+  },
+  
+  "api_services": {
+    "primary_video": {
+      "service": "Leonardo AI",
+      "free_tier": "150 tokens/day (renews daily)",
+      "cost_per_generation": "~15 tokens",
+      "daily_capacity": "10 videos",
+      "signup_url": "https://leonardo.ai",
+      "sustainability_rating": "A+"
+    },
+    
+    "fallback_video": {
+      "service": "Replicate",
+      "free_tier": "$10/month credit",
+      "cost_per_generation": "~$0.01",
+      "monthly_capacity": "1000 videos",
+      "signup_url": "https://replicate.com",
+      "sustainability_rating": "A"
+    },
+    
+    "audio_primary": {
+      "service": "StreamElements TTS",
+      "free_tier": "Unlimited",
+      "cost_per_generation": "$0.00",
+      "sustainability_rating": "A++"
+    },
+    
+    "audio_fallback": {
+      "service": "Murf.ai",
+      "free_tier": "10 minutes/month",
+      "cost_per_generation": "~5 seconds",
+      "monthly_capacity": "120 videos",
+      "signup_url": "https://murf.ai",
+      "sustainability_rating": "B+"
+    },
+    
+    "youtube_upload": {
+      "service": "YouTube Data API v3",
+      "free_tier": "10,000 quota units/day",
+      "cost_per_upload": "~1600 quota units",
+      "daily_capacity": "6 uploads",
+      "sustainability_rating": "A+"
+    }
+  },
+  
+  "execution_schedule": {
+    "frequency": "hourly",
+    "cron_expression": "0 * * * *",
+    "timezone": "UTC",
+    "max_execution_time": "300 seconds"
+  },
+  
+  "video_specifications": {
+    "title_template": "ASMR Metallic Slicing: The Luxury Chrome Avocado Macro Slow Motion #Shorts",
+    "duration": "15 seconds",
+    "resolution": "576x1024 (9:16)",
+    "format": "MP4",
+    "quality": "High (1080p equivalent)",
+    "audio_quality": "44.1kHz stereo"
+  },
+  
+  "content_variations": {
+    "metal_types": ["Chrome", "Pewter", "Brushed Steel", "Titanium", "Copper"],
+    "cutting_objects": ["Avocado", "Apple", "Citrus", "Geometric Shapes"],
+    "lighting_styles": ["Studio", "Dramatic", "Soft", "High-contrast"],
+    "camera_angles": ["Macro", "Ultra-close", "Side-angle", "Top-down"]
+  }
+}
